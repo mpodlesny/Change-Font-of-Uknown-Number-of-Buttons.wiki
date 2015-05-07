@@ -23,3 +23,8 @@
         btnActive.Font = bFont
 
     End Sub
+
+The calling function would be paced in a button's click event and would look like the following:
+        Private Sub Button1_Click(sender As System.Object, e As System.EventArgs) Handles BUtton1.Click
+           pubsubResetButtonFonts(Me, sender)
+        End Sub
